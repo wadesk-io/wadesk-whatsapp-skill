@@ -1,0 +1,5 @@
+{
+  "skillVersion": "1.0.0",
+  "name": "wadesk-whatsapp",
+  "platforms": ["workbuddy", "qwenwork", "claude-code", "codex", "openclaw", "cursor"]
+}
