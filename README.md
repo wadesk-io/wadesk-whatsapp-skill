@@ -1,3 +1,5 @@
+[简体中文](README.md) | [English](README_en.md)
+
 # WADesk WhatsApp Skill
 
 **WADesk 官方 Agent Skill**：在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI 助手里，通过 WADesk 本机 MCP 操作 WhatsApp——检查连接、检索会话、管理客户与标签、发送消息、创建群发任务、挖掘线索。

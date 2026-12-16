@@ -29,3 +29,14 @@
 
 适用：外贸与跨境团队的 WhatsApp 客户跟进、消息发送、群发、会话检索、线索挖掘。
 不适用：仅咨询 WhatsApp 文案、话术或平台规则；不使用 WADesk 或其他 SCRM 的场景。
+
+
+## WADesk WhatsApp Skill (English)
+
+Official WADesk Agent Skill, v1.0.0. Operate WhatsApp through WADesk's local MCP server from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other clients: check the connection, search chats, manage customers and tags, send messages, create broadcast tasks and mine leads. When not connected, it detects the local MCP state and guides installing WADesk, starting MCP and adding the connector.
+
+Install prompt: send "Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/openclaw-wadesk-skill" to your AI agent. CLI: `npx skills add wadesk-io/openclaw-wadesk-skill -g -y`.
+
+Prerequisites: WADesk desktop client (macOS / Windows) with a logged-in WhatsApp account; Settings -> MCP Service -> Start; add a custom Streamable HTTP connector (`http://127.0.0.1:8080/mcp`, Bearer token `wad-...`) in your AI client. The MCP server is local-only; the AI client and WADesk must run on the same computer.
+
+Docs: https://wadesk-io.github.io/openclaw-wadesk-skill/ · Install: https://wadesk-io.github.io/openclaw-wadesk-skill/install.html · FAQ: https://wadesk-io.github.io/openclaw-wadesk-skill/faq.html
