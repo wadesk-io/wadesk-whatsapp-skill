@@ -68,6 +68,26 @@ WADesk MCP 提供 7 个工具：
 - `SKILL.md`、`release.json`、`references/`、`scripts/`：Skill 本体与参考、检测脚本
 - `tests/`：检测脚本冒烟测试
 - `docs/`：文档站源码（GitHub Pages），含 `llms.txt`
+- `build.mjs`、`package.json`：多平台构建脚本
+
+## 通用化：一份源，多端构建
+
+仓库根目录的 `SKILL.md` 是唯一内容源（WorkBuddy 风格 frontmatter + 平台无关正文）。`build.mjs` 按平台生成三套包，目录名统一为 `wadesk-whatsapp/`：
+
+| 平台 | 产物 | frontmatter 适配 |
+|---|---|---|
+| WorkBuddy | `dist/workbuddy/wadesk-whatsapp-workbuddy.zip` | 原样：`display_name` / `description_zh` / `description_en` / `examples_zh` / `examples_en` / `author` / `version` |
+| 千问办公 | `dist/qianwen/wadesk-whatsapp-qianwen.zip` | 加 `skill_type: mcp_interface`、`TRIGGER:` / `SKIP:`、`trigger` / `non-trigger`、`metadata.version`；引用去掉 `@` |
+| Agent Skills（Claude Code / Codex / Cursor / OpenClaw） | `dist/agent-skills/wadesk-whatsapp-agent-skills.zip` | 仅 `name` / `description` / `license` / `metadata.version` |
+
+```bash
+node build.mjs
+# workbuddy      dist/workbuddy/wadesk-whatsapp-workbuddy.zip
+# qianwen        dist/qianwen/wadesk-whatsapp-qianwen.zip
+# agent-skills   dist/agent-skills/wadesk-whatsapp-agent-skills.zip
+```
+
+`dist/` 不入库；需要安装包时在本地构建，或从 Release 下载。
 
 ## 相关入口
 

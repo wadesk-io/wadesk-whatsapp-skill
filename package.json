@@ -1,0 +1,11 @@
+{
+  "name": "wadesk-whatsapp-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WADesk WhatsApp Agent Skill — single source, multi-platform build (WorkBuddy / QwenWork / Agent Skills)",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "bash tests/test_check_wadesk_mcp.sh"
+  }
+}
