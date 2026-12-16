@@ -1,14 +1,16 @@
 [简体中文](README.md) | [English](README_en.md)
 
-# WADesk WhatsApp Skill
+# WADesk WhatsApp Skill (WhatsApp MCP)
 
-**The official WADesk Agent Skill**: operate WhatsApp from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other AI assistants through WADesk's local MCP server — check the connection, search chats, manage customers and tags, send messages, create broadcast tasks and mine leads.
+**The official WADesk WhatsApp Skill / WhatsApp MCP integration**: operate WhatsApp from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other AI assistants through WADesk's local WhatsApp MCP server — check the connection, search chats, manage customers and tags, send messages, create broadcast tasks and mine leads.
 
 [![Release](https://img.shields.io/github/v/release/wadesk-io/wadesk-whatsapp-skill?style=flat-square)](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest)
 [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-111827?style=flat-square)](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
 [![License](https://img.shields.io/badge/license-MIT-25b864?style=flat-square)](./LICENSE)
 
 > Docs: <https://wadesk-io.github.io/wadesk-whatsapp-skill/> · Install guide: <https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html>
+>
+> Keywords: WhatsApp MCP · WhatsApp Skill · WhatsApp CRM · WhatsApp bulk sender · WhatsApp multi-account · WorkBuddy WhatsApp · QwenWork WhatsApp
 
 ## Platform support
 

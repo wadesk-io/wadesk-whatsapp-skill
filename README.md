@@ -1,14 +1,16 @@
 [简体中文](README.md) | [English](README_en.md)
 
-# WADesk WhatsApp Skill
+# WADesk WhatsApp Skill（WhatsApp MCP）
 
-**WADesk 官方 Agent Skill**：在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI 助手里，通过 WADesk 本机 MCP 操作 WhatsApp——检查连接、检索会话、管理客户与标签、发送消息、创建群发任务、挖掘线索。
+**WADesk 官方 WhatsApp Skill / WhatsApp MCP 接入**：在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI 助手里，通过 WADesk 本机 WhatsApp MCP 操作 WhatsApp——检查连接、检索会话、管理客户与标签、发送消息、创建群发任务、挖掘线索。
 
 [![Release](https://img.shields.io/github/v/release/wadesk-io/wadesk-whatsapp-skill?style=flat-square)](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest)
 [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-111827?style=flat-square)](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
 [![License](https://img.shields.io/badge/license-MIT-25b864?style=flat-square)](./LICENSE)
 
 > 完整文档：<https://wadesk-io.github.io/wadesk-whatsapp-skill/> · 各平台接入：<https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html>
+>
+> 关键词：WhatsApp MCP · WhatsApp Skill · WhatsApp CRM · WhatsApp 群发 · WhatsApp 多账号 · WorkBuddy WhatsApp · 千问办公 WhatsApp
 
 ## 平台支持
 

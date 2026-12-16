@@ -1,10 +1,10 @@
 ---
-title: WADesk WhatsApp Skill
+title: WADesk WhatsApp Skill · WhatsApp MCP
 ---
 
-# WADesk WhatsApp Skill
+# WADesk WhatsApp Skill（WhatsApp MCP）
 
-**在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI 助手里，用自然语言操作 WhatsApp。**
+**WADesk 官方 WhatsApp Skill / WhatsApp MCP**：在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI 助手里，用自然语言操作 WhatsApp。
 
 [![GitHub](https://img.shields.io/badge/GitHub-wadesk--io%2Fopenclaw--wadesk--skill-111827)](https://github.com/wadesk-io/wadesk-whatsapp-skill)
 [![官网](https://img.shields.io/badge/官网-wadesk.io-25b864)](https://wadesk.io)
