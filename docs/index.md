@@ -6,7 +6,7 @@ title: WADesk WhatsApp Skill
 
 **在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI 助手里，用自然语言操作 WhatsApp。**
 
-[![GitHub](https://img.shields.io/badge/GitHub-wadesk--io%2Fopenclaw--wadesk--skill-111827)](https://github.com/wadesk-io/openclaw-wadesk-skill)
+[![GitHub](https://img.shields.io/badge/GitHub-wadesk--io%2Fopenclaw--wadesk--skill-111827)](https://github.com/wadesk-io/wadesk-whatsapp-skill)
 [![官网](https://img.shields.io/badge/官网-wadesk.io-25b864)](https://wadesk.io)
 
 ## 它能做什么
@@ -25,26 +25,26 @@ title: WADesk WhatsApp Skill
 把这句话发给你的 AI Agent：
 
 ```text
-请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/openclaw-wadesk-skill
+请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/wadesk-whatsapp-skill
 ```
 
 命令行安装：
 
 ```bash
-npx skills add wadesk-io/openclaw-wadesk-skill -g -y
+npx skills add wadesk-io/wadesk-whatsapp-skill -g -y
 ```
 
 或者手动把仓库根目录的 `SKILL.md`、`release.json`、`references/`、`scripts/` 复制到宿主 skills 目录下的 `wadesk-whatsapp/`。
 
 ## 下载安装包
 
-按平台选择（来自 [Release](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest)）：
+按平台选择（来自 [Release](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest)）：
 
 | 平台 | 安装包 |
 |---|---|
-| WorkBuddy | [wadesk-whatsapp-workbuddy.zip](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-workbuddy.zip) |
-| 千问办公（QwenWork） | [wadesk-whatsapp-qianwen.zip](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip) |
-| Claude Code / Codex / Cursor / OpenClaw | [wadesk-whatsapp-agent-skills.zip](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip) |
+| WorkBuddy | [wadesk-whatsapp-workbuddy.zip](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-workbuddy.zip) |
+| 千问办公（QwenWork） | [wadesk-whatsapp-qianwen.zip](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip) |
+| Claude Code / Codex / Cursor / OpenClaw | [wadesk-whatsapp-agent-skills.zip](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip) |
 
 三套包由同一份 `SKILL.md` 构建，目录名统一为 `wadesk-whatsapp/`。
 
@@ -59,7 +59,7 @@ npx skills add wadesk-io/openclaw-wadesk-skill -g -y
 
 - [各平台接入](/install.html)：WorkBuddy、千问办公、Claude Code、Codex、Cursor、OpenClaw
 - [常见问题](/faq.html)
-- [GitHub 仓库](https://github.com/wadesk-io/openclaw-wadesk-skill)
+- [GitHub 仓库](https://github.com/wadesk-io/wadesk-whatsapp-skill)
 - [llms.txt](/llms.txt)
 
 ## 关于 WADesk

@@ -4,11 +4,11 @@
 
 **The official WADesk Agent Skill**: operate WhatsApp from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other AI assistants through WADesk's local MCP server — check the connection, search chats, manage customers and tags, send messages, create broadcast tasks and mine leads.
 
-[![Release](https://img.shields.io/github/v/release/wadesk-io/openclaw-wadesk-skill?style=flat-square)](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest)
-[![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-111827?style=flat-square)](https://wadesk-io.github.io/openclaw-wadesk-skill/)
+[![Release](https://img.shields.io/github/v/release/wadesk-io/wadesk-whatsapp-skill?style=flat-square)](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest)
+[![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-111827?style=flat-square)](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
 [![License](https://img.shields.io/badge/license-MIT-25b864?style=flat-square)](./LICENSE)
 
-> Docs: <https://wadesk-io.github.io/openclaw-wadesk-skill/> · Install guide: <https://wadesk-io.github.io/openclaw-wadesk-skill/install.html>
+> Docs: <https://wadesk-io.github.io/wadesk-whatsapp-skill/> · Install guide: <https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html>
 
 ## Platform support
 
@@ -16,9 +16,9 @@ All three packages are built from the same `SKILL.md`; the folder name is always
 
 | Platform | Status | Package (Release) |
 |---|---|---|
-| **WorkBuddy** | ✅ Adapted (display fields, `version`, `@references/`) | [`wadesk-whatsapp-workbuddy.zip`](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-workbuddy.zip) |
-| **QwenWork (千问办公)** | ✅ Adapted (`skill_type: mcp_interface`, `TRIGGER:`/`SKIP:`, `metadata.version`) | [`wadesk-whatsapp-qianwen.zip`](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip) |
-| **Claude Code / Codex / Cursor / OpenClaw** (Agent Skills) | ✅ Standard `SKILL.md` (`name` + `description` + `metadata.version`) | [`wadesk-whatsapp-agent-skills.zip`](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip) |
+| **WorkBuddy** | ✅ Adapted (display fields, `version`, `@references/`) | [`wadesk-whatsapp-workbuddy.zip`](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-workbuddy.zip) |
+| **QwenWork (千问办公)** | ✅ Adapted (`skill_type: mcp_interface`, `TRIGGER:`/`SKIP:`, `metadata.version`) | [`wadesk-whatsapp-qianwen.zip`](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip) |
+| **Claude Code / Codex / Cursor / OpenClaw** (Agent Skills) | ✅ Standard `SKILL.md` (`name` + `description` + `metadata.version`) | [`wadesk-whatsapp-agent-skills.zip`](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip) |
 
 > WorkBuddy and QwenWork packages follow their platform specs. The Agent Skills package follows the open spec but has not been tested client-by-client yet. `npx skills add` is also untested — please open an Issue if you hit a problem.
 
@@ -27,7 +27,7 @@ All three packages are built from the same `SKILL.md`; the folder name is always
 Send this to your AI agent (WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor, etc.):
 
 ```text
-Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/openclaw-wadesk-skill
+Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/wadesk-whatsapp-skill
 ```
 
 **Instructions for the agent**:
@@ -41,25 +41,25 @@ No need to copy `docs/`, `tests/`, or `build.mjs`. After installing, tell the us
 CLI install (Agent Skills layout, untested):
 
 ```bash
-npx skills add wadesk-io/openclaw-wadesk-skill -g -y
+npx skills add wadesk-io/wadesk-whatsapp-skill -g -y
 ```
 
 ## Manual install (WorkBuddy example)
 
 ```bash
-git clone https://github.com/wadesk-io/openclaw-wadesk-skill.git
+git clone https://github.com/wadesk-io/wadesk-whatsapp-skill.git
 mkdir -p ~/.workbuddy/skills/wadesk-whatsapp
-cp openclaw-wadesk-skill/SKILL.md openclaw-wadesk-skill/release.json ~/.workbuddy/skills/wadesk-whatsapp/
-cp -R openclaw-wadesk-skill/references openclaw-wadesk-skill/scripts ~/.workbuddy/skills/wadesk-whatsapp/
+cp wadesk-whatsapp-skill/SKILL.md wadesk-whatsapp-skill/release.json ~/.workbuddy/skills/wadesk-whatsapp/
+cp -R wadesk-whatsapp-skill/references wadesk-whatsapp-skill/scripts ~/.workbuddy/skills/wadesk-whatsapp/
 ```
 
-For QwenWork, Claude Code, Codex, Cursor and OpenClaw install paths and MCP configuration, see [Install guide](https://wadesk-io.github.io/openclaw-wadesk-skill/install.html).
+For QwenWork, Claude Code, Codex, Cursor and OpenClaw install paths and MCP configuration, see [Install guide](https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html).
 
 ## Prerequisites
 
 - **WADesk desktop client** (macOS / Windows) with at least one WhatsApp account logged in: [download](https://wadesk.io/cn/download)
 - In WADesk open **Settings → MCP Service → Start** and copy the connection config with the `wad-` token
-- Add the connector in your AI client (see [docs/install](https://wadesk-io.github.io/openclaw-wadesk-skill/install.html)):
+- Add the connector in your AI client (see [docs/install](https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html)):
   - WorkBuddy: Connectors → More connectors → Custom connector → Configure MCP
   - QwenWork: Extensions → Connectors → + Add → paste JSON config → **start a new conversation**
   - Other clients: paste the `mcpServers` config into the client's MCP settings
@@ -110,14 +110,14 @@ The root `SKILL.md` is the single source (WorkBuddy-style frontmatter + platform
 node build.mjs
 ```
 
-`dist/` is not committed; install packages are published on [Releases](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest).
+`dist/` is not committed; install packages are published on [Releases](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest).
 
 ## Links
 
 - [WADesk website](https://wadesk.io) · [Pricing](https://wadesk.io/cn/pricing) · [Download](https://wadesk.io/cn/download)
 - [WADesk org](https://github.com/wadesk-io)
 - [llms.txt (for LLMs)](https://github.com/wadesk-io/llms.txt)
-- [Docs](https://wadesk-io.github.io/openclaw-wadesk-skill/) · [FAQ](https://wadesk-io.github.io/openclaw-wadesk-skill/faq.html)
+- [Docs](https://wadesk-io.github.io/wadesk-whatsapp-skill/) · [FAQ](https://wadesk-io.github.io/wadesk-whatsapp-skill/faq.html)
 
 ## Safety and confirmation
 

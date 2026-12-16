@@ -9,7 +9,7 @@ title: 常见问题
 不能。WADesk MCP 跑在 WADesk 桌面客户端里，需要先安装并登录至少一个 WhatsApp 账号（免费版支持 2 个端口，MCP 全版本可用）。可以把这个地址发给 AI Agent，让它带你装：
 
 ```text
-请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/openclaw-wadesk-skill
+请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/wadesk-whatsapp-skill
 ```
 
 ## 客户端看不到 WADesk 工具？

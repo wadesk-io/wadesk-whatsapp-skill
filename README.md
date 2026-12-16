@@ -4,11 +4,11 @@
 
 **WADesk 官方 Agent Skill**：在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI 助手里，通过 WADesk 本机 MCP 操作 WhatsApp——检查连接、检索会话、管理客户与标签、发送消息、创建群发任务、挖掘线索。
 
-[![Release](https://img.shields.io/github/v/release/wadesk-io/openclaw-wadesk-skill?style=flat-square)](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest)
-[![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-111827?style=flat-square)](https://wadesk-io.github.io/openclaw-wadesk-skill/)
+[![Release](https://img.shields.io/github/v/release/wadesk-io/wadesk-whatsapp-skill?style=flat-square)](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest)
+[![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-111827?style=flat-square)](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
 [![License](https://img.shields.io/badge/license-MIT-25b864?style=flat-square)](./LICENSE)
 
-> 完整文档：<https://wadesk-io.github.io/openclaw-wadesk-skill/> · 各平台接入：<https://wadesk-io.github.io/openclaw-wadesk-skill/install.html>
+> 完整文档：<https://wadesk-io.github.io/wadesk-whatsapp-skill/> · 各平台接入：<https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html>
 
 ## 平台支持
 
@@ -16,9 +16,9 @@
 
 | 平台 | 状态 | 安装包（Release） |
 |---|---|---|
-| **WorkBuddy** | ✅ 已适配（展示字段、`version`、`@references/`） | [`wadesk-whatsapp-workbuddy.zip`](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-workbuddy.zip) |
-| **千问办公（QwenWork）** | ✅ 已适配（`skill_type: mcp_interface`、`TRIGGER:`/`SKIP:`、`metadata.version`） | [`wadesk-whatsapp-qianwen.zip`](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip) |
-| **Claude Code / Codex / Cursor / OpenClaw**（Agent Skills） | ✅ 标准 `SKILL.md`（`name` + `description` + `metadata.version`） | [`wadesk-whatsapp-agent-skills.zip`](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip) |
+| **WorkBuddy** | ✅ 已适配（展示字段、`version`、`@references/`） | [`wadesk-whatsapp-workbuddy.zip`](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-workbuddy.zip) |
+| **千问办公（QwenWork）** | ✅ 已适配（`skill_type: mcp_interface`、`TRIGGER:`/`SKIP:`、`metadata.version`） | [`wadesk-whatsapp-qianwen.zip`](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip) |
+| **Claude Code / Codex / Cursor / OpenClaw**（Agent Skills） | ✅ 标准 `SKILL.md`（`name` + `description` + `metadata.version`） | [`wadesk-whatsapp-agent-skills.zip`](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip) |
 
 > 说明：WorkBuddy 与千问办公的包按对应平台规范构建；Agent Skills 包遵循通用规范，尚未在各客户端逐一实测。`npx skills add` 安装方式也尚未实测，遇到问题请提 Issue。
 
@@ -27,7 +27,7 @@
 把这句话发给你的 AI Agent（WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等）：
 
 ```text
-请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/openclaw-wadesk-skill
+请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/wadesk-whatsapp-skill
 ```
 
 **给 Agent 的安装说明**：
@@ -41,25 +41,25 @@
 命令行安装（Agent Skills 布局，尚未实测）：
 
 ```bash
-npx skills add wadesk-io/openclaw-wadesk-skill -g -y
+npx skills add wadesk-io/wadesk-whatsapp-skill -g -y
 ```
 
 ## 手动安装（WorkBuddy 示例）
 
 ```bash
-git clone https://github.com/wadesk-io/openclaw-wadesk-skill.git
+git clone https://github.com/wadesk-io/wadesk-whatsapp-skill.git
 mkdir -p ~/.workbuddy/skills/wadesk-whatsapp
-cp openclaw-wadesk-skill/SKILL.md openclaw-wadesk-skill/release.json ~/.workbuddy/skills/wadesk-whatsapp/
-cp -R openclaw-wadesk-skill/references openclaw-wadesk-skill/scripts ~/.workbuddy/skills/wadesk-whatsapp/
+cp wadesk-whatsapp-skill/SKILL.md wadesk-whatsapp-skill/release.json ~/.workbuddy/skills/wadesk-whatsapp/
+cp -R wadesk-whatsapp-skill/references wadesk-whatsapp-skill/scripts ~/.workbuddy/skills/wadesk-whatsapp/
 ```
 
-千问办公、Claude Code、Codex、Cursor、OpenClaw 的安装位置与配置见 [各平台接入](https://wadesk-io.github.io/openclaw-wadesk-skill/install.html)。
+千问办公、Claude Code、Codex、Cursor、OpenClaw 的安装位置与配置见 [各平台接入](https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html)。
 
 ## 前置条件
 
 - **WADesk 桌面客户端**（macOS / Windows），已登录至少一个 WhatsApp 账号：[下载](https://wadesk.io/cn/download)
 - 在 WADesk 中打开 **设置 → MCP 服务 → 启动**，复制带 `wad-` Token 的连接配置
-- 在 AI 客户端里添加连接器（见 [docs/install](https://wadesk-io.github.io/openclaw-wadesk-skill/install.html)）：
+- 在 AI 客户端里添加连接器（见 [docs/install](https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html)）：
   - WorkBuddy：连接器 → 更多连接器 → 自定义连接器 → 配置 MCP
   - 千问办公：扩展 → 连接器 → + 添加 → 粘贴 JSON 配置 → **新建对话**
   - 其他客户端：把 `mcpServers` 配置粘贴到对应 MCP 设置
@@ -113,14 +113,14 @@ node build.mjs
 # agent-skills   dist/agent-skills/wadesk-whatsapp-agent-skills.zip
 ```
 
-`dist/` 不入库；安装包见 [Release](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest)。
+`dist/` 不入库；安装包见 [Release](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest)。
 
 ## 相关入口
 
 - [WADesk 官网](https://wadesk.io) · [定价](https://wadesk.io/cn/pricing) · [下载](https://wadesk.io/cn/download)
 - [WADesk 组织主页](https://github.com/wadesk-io)
 - [llms.txt（给大模型读）](https://github.com/wadesk-io/llms.txt)
-- [使用文档](https://wadesk-io.github.io/openclaw-wadesk-skill/) · [常见问题](https://wadesk-io.github.io/openclaw-wadesk-skill/faq.html)
+- [使用文档](https://wadesk-io.github.io/wadesk-whatsapp-skill/) · [常见问题](https://wadesk-io.github.io/wadesk-whatsapp-skill/faq.html)
 
 ## 安全与确认
 

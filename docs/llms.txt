@@ -2,7 +2,7 @@
 
 > WADesk 官方 Agent Skill，版本 1.0.0。在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等客户端里，通过 WADesk 本机 MCP 操作 WhatsApp：检查连接、检索会话、管理客户、发送消息、群发任务、线索挖掘。未连接时自动检测本机 MCP 并引导安装 WADesk、启动 MCP、添加连接器。
 
-安装话术：把“请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/openclaw-wadesk-skill”发给 AI Agent。命令行：`npx skills add wadesk-io/openclaw-wadesk-skill -g -y`。
+安装话术：把“请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/wadesk-whatsapp-skill”发给 AI Agent。命令行：`npx skills add wadesk-io/wadesk-whatsapp-skill -g -y`。
 
 前置条件：WADesk 桌面客户端（macOS / Windows），已登录至少一个 WhatsApp 账号；在 设置 → MCP 服务 → 启动；然后在 AI 客户端添加自定义连接器（Streamable HTTP，`http://127.0.0.1:8080/mcp`，Bearer Token `wad-...`）。MCP 仅本机可用，AI 客户端与 WADesk 需在同一台电脑。
 
@@ -18,10 +18,10 @@
 
 ## 文档
 
-- [使用文档](https://wadesk-io.github.io/openclaw-wadesk-skill/)
-- [各平台接入](https://wadesk-io.github.io/openclaw-wadesk-skill/install.html)：WorkBuddy、千问办公、Claude Code、Codex、Cursor、OpenClaw
-- [常见问题](https://wadesk-io.github.io/openclaw-wadesk-skill/faq.html)
-- [GitHub 仓库](https://github.com/wadesk-io/openclaw-wadesk-skill)
+- [使用文档](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
+- [各平台接入](https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html)：WorkBuddy、千问办公、Claude Code、Codex、Cursor、OpenClaw
+- [常见问题](https://wadesk-io.github.io/wadesk-whatsapp-skill/faq.html)
+- [GitHub 仓库](https://github.com/wadesk-io/wadesk-whatsapp-skill)
 - [WADesk llms.txt](https://github.com/wadesk-io/llms.txt)
 - [WADesk 官网](https://wadesk.io)
 
@@ -35,8 +35,8 @@
 
 Official WADesk Agent Skill, v1.0.0. Operate WhatsApp through WADesk's local MCP server from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other clients: check the connection, search chats, manage customers and tags, send messages, create broadcast tasks and mine leads. When not connected, it detects the local MCP state and guides installing WADesk, starting MCP and adding the connector.
 
-Install prompt: send "Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/openclaw-wadesk-skill" to your AI agent. CLI: `npx skills add wadesk-io/openclaw-wadesk-skill -g -y`.
+Install prompt: send "Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/wadesk-whatsapp-skill" to your AI agent. CLI: `npx skills add wadesk-io/wadesk-whatsapp-skill -g -y`.
 
 Prerequisites: WADesk desktop client (macOS / Windows) with a logged-in WhatsApp account; Settings -> MCP Service -> Start; add a custom Streamable HTTP connector (`http://127.0.0.1:8080/mcp`, Bearer token `wad-...`) in your AI client. The MCP server is local-only; the AI client and WADesk must run on the same computer.
 
-Docs: https://wadesk-io.github.io/openclaw-wadesk-skill/ · Install: https://wadesk-io.github.io/openclaw-wadesk-skill/install.html · FAQ: https://wadesk-io.github.io/openclaw-wadesk-skill/faq.html
+Docs: https://wadesk-io.github.io/wadesk-whatsapp-skill/ · Install: https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html · FAQ: https://wadesk-io.github.io/wadesk-whatsapp-skill/faq.html
