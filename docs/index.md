@@ -36,6 +36,18 @@ npx skills add wadesk-io/openclaw-wadesk-skill -g -y
 
 或者手动把仓库根目录的 `SKILL.md`、`release.json`、`references/`、`scripts/` 复制到宿主 skills 目录下的 `wadesk-whatsapp/`。
 
+## 下载安装包
+
+按平台选择（来自 [Release](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest)）：
+
+| 平台 | 安装包 |
+|---|---|
+| WorkBuddy | [wadesk-whatsapp-workbuddy.zip](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-workbuddy.zip) |
+| 千问办公（QwenWork） | [wadesk-whatsapp-qianwen.zip](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip) |
+| Claude Code / Codex / Cursor / OpenClaw | [wadesk-whatsapp-agent-skills.zip](https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip) |
+
+三套包由同一份 `SKILL.md` 构建，目录名统一为 `wadesk-whatsapp/`。
+
 ## 快速开始
 
 1. 安装并登录 [WADesk 桌面客户端](https://wadesk.io/cn/download)
