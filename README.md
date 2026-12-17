@@ -1,4 +1,4 @@
-[简体中文](README.md) | [English](README_en.md) | [Bahasa Indonesia](README_id.md)
+[简体中文](README.md) | [English](README_en.md) | [Bahasa Indonesia](README_id.md) | [Español](README_es.md) | [Português](README_pt.md) | [العربية](README_ar.md) | [हिन्दी](README_hi.md) | [Tiếng Việt](README_vi.md) | [ไทย](README_th.md) | [Bahasa Melayu](README_ms.md) | [Türkçe](README_tr.md) | [Filipino](README_fil.md) | [اردو](README_ur.md)
 
 # WADesk WhatsApp Skill（WhatsApp MCP）
 
