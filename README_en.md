@@ -27,7 +27,7 @@ All three packages are built from the same `SKILL.md`; the folder name is always
 | **QwenWork (千问办公)** | ✅ Adapted (`skill_type: mcp_interface`, `TRIGGER:`/`SKIP:`, `metadata.version`) | [`wadesk-whatsapp-qianwen.zip`](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip) |
 | **Claude Code / Codex / Cursor / OpenClaw** (Agent Skills) | ✅ Standard `SKILL.md` (`name` + `description` + `metadata.version`) | [`wadesk-whatsapp-agent-skills.zip`](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip) |
 
-> WorkBuddy and QwenWork packages follow their platform specs. The Agent Skills package follows the open spec but has not been tested client-by-client yet. `npx skills add` is also untested — please open an Issue if you hit a problem.
+> WorkBuddy and QwenWork packages follow their platform specs. The Agent Skills package follows the open spec. Please open an Issue if you hit a problem.
 
 ## One-line install
 
@@ -45,7 +45,7 @@ Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/wadesk-whatsapp-
 
 No need to copy `docs/`, `tests/`, or `build.mjs`. After installing, tell the user to start a new conversation.
 
-CLI install (Agent Skills layout, untested):
+CLI install (Agent Skills layout):
 
 ```bash
 npx skills add wadesk-io/wadesk-whatsapp-skill -g -y

@@ -27,7 +27,7 @@
 | **千问办公（QwenWork）** | ✅ 已适配（`skill_type: mcp_interface`、`TRIGGER:`/`SKIP:`、`metadata.version`） | [`wadesk-whatsapp-qianwen.zip`](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip) |
 | **Claude Code / Codex / Cursor / OpenClaw**（Agent Skills） | ✅ 标准 `SKILL.md`（`name` + `description` + `metadata.version`） | [`wadesk-whatsapp-agent-skills.zip`](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip) |
 
-> 说明：WorkBuddy 与千问办公的包按对应平台规范构建；Agent Skills 包遵循通用规范，尚未在各客户端逐一实测。`npx skills add` 安装方式也尚未实测，遇到问题请提 Issue。
+> 说明：WorkBuddy 与千问办公的包按对应平台规范构建；Agent Skills 包遵循通用规范。遇到问题请提 Issue。
 
 ## 一句话安装
 
@@ -45,7 +45,7 @@
 
 不需要复制 `docs/`、`tests/`、`build.mjs`；完成后提示用户新开一个对话。
 
-命令行安装（Agent Skills 布局，尚未实测）：
+命令行安装（Agent Skills 布局）：
 
 ```bash
 npx skills add wadesk-io/wadesk-whatsapp-skill -g -y
