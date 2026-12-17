@@ -1,16 +1,21 @@
-[简体中文](README.md) | [English](README_en.md)
+[简体中文](README.md) | [English](README_en.md) | [Bahasa Indonesia](README_id.md)
 
 # WADesk WhatsApp Skill (WhatsApp MCP)
 
 **The official WADesk WhatsApp Skill / WhatsApp MCP integration**: operate WhatsApp from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other AI assistants through WADesk's local WhatsApp MCP server — check the connection, search chats, manage customers and tags, send messages, create broadcast tasks and mine leads.
 
+[![Website](https://img.shields.io/badge/website-wadesk.io-25b864?style=flat-square)](https://wadesk.io)
 [![Release](https://img.shields.io/github/v/release/wadesk-io/wadesk-whatsapp-skill?style=flat-square)](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest)
 [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-111827?style=flat-square)](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
 [![License](https://img.shields.io/badge/license-MIT-25b864?style=flat-square)](./LICENSE)
 
-> Docs: <https://wadesk-io.github.io/wadesk-whatsapp-skill/> · Install guide: <https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html>
+![WADesk WhatsApp CRM workspace: Team Inbox, customer profile and AI Agent](assets/screenshots/wadesk-team-inbox.webp)
+
+> Website: <https://wadesk.io> · Docs: <https://wadesk-io.github.io/wadesk-whatsapp-skill/> · Install guide: <https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html>
 >
 > Keywords: WhatsApp MCP · WhatsApp Skill · WhatsApp CRM · WhatsApp bulk sender · WhatsApp multi-account · WorkBuddy WhatsApp · QwenWork WhatsApp
+
+**What is WADesk?** WADesk is a WhatsApp CRM for cross-border and foreign-trade teams — multi-account management, Team Inbox, bulk messaging, group marketing, lead discovery, number validation and AI customer service. Website: <https://wadesk.io> · Pricing: <https://wadesk.io/cn/pricing>. This repo is WADesk's official Agent Skill and WhatsApp MCP integration.
 
 ## Platform support
 
@@ -84,6 +89,18 @@ The WADesk MCP server exposes 7 tools:
 
 Plus 3 data resources and 2 prompt templates.
 
+## WADesk product screenshots
+
+| Customer Center: stages, sources and follow-up dashboard | Google Maps lead discovery: find businesses by city and industry |
+|---|---|
+| ![WADesk Customer Center](assets/screenshots/wadesk-customer-center.webp) | ![WADesk Google Maps lead discovery](assets/screenshots/wadesk-google-maps-leads.webp) |
+
+| Follow-up and customer statistics | AI customer service and AI Copilot |
+|---|---|
+| ![WADesk customer statistics](assets/screenshots/wadesk-followers-stats.webp) | ![WADesk AI customer service](assets/screenshots/wadesk-ai-agent.webp) |
+
+> Screenshots are from the [WADesk website](https://wadesk.io) product pages; the actual UI may vary by client version.
+
 ## Examples
 
 - Which WADesk WhatsApp accounts are online?
@@ -116,7 +133,8 @@ node build.mjs
 
 ## Links
 
-- [WADesk website](https://wadesk.io) · [Pricing](https://wadesk.io/cn/pricing) · [Download](https://wadesk.io/cn/download)
+- [WADesk website](https://wadesk.io) · [English](https://wadesk.io) · [Bahasa Indonesia](https://wadesk.io/id) · [中文](https://wadesk.io/cn)
+- [Pricing](https://wadesk.io/cn/pricing) · [Download](https://wadesk.io/cn/download) · [Free trial](https://wadesk.io/cn/register)
 - [WADesk org](https://github.com/wadesk-io)
 - [llms.txt (for LLMs)](https://github.com/wadesk-io/llms.txt)
 - [Docs](https://wadesk-io.github.io/wadesk-whatsapp-skill/) · [FAQ](https://wadesk-io.github.io/wadesk-whatsapp-skill/faq.html)

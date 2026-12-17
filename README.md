@@ -1,16 +1,21 @@
-[简体中文](README.md) | [English](README_en.md)
+[简体中文](README.md) | [English](README_en.md) | [Bahasa Indonesia](README_id.md)
 
 # WADesk WhatsApp Skill（WhatsApp MCP）
 
 **WADesk 官方 WhatsApp Skill / WhatsApp MCP 接入**：在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI 助手里，通过 WADesk 本机 WhatsApp MCP 操作 WhatsApp——检查连接、检索会话、管理客户与标签、发送消息、创建群发任务、挖掘线索。
 
+[![官网](https://img.shields.io/badge/官网-wadesk.io-25b864?style=flat-square)](https://wadesk.io)
 [![Release](https://img.shields.io/github/v/release/wadesk-io/wadesk-whatsapp-skill?style=flat-square)](https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest)
 [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-111827?style=flat-square)](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
 [![License](https://img.shields.io/badge/license-MIT-25b864?style=flat-square)](./LICENSE)
 
-> 完整文档：<https://wadesk-io.github.io/wadesk-whatsapp-skill/> · 各平台接入：<https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html>
+![WADesk WhatsApp CRM 工作台：Team Inbox、客户资料与 AI Agent](assets/screenshots/wadesk-team-inbox.webp)
+
+> 官网：<https://wadesk.io> · 完整文档：<https://wadesk-io.github.io/wadesk-whatsapp-skill/> · 各平台接入：<https://wadesk-io.github.io/wadesk-whatsapp-skill/install.html>
 >
 > 关键词：WhatsApp MCP · WhatsApp Skill · WhatsApp CRM · WhatsApp 群发 · WhatsApp 多账号 · WorkBuddy WhatsApp · 千问办公 WhatsApp
+
+**WADesk 是什么**：WADesk 是面向出海与外贸团队的 WhatsApp CRM——多账号管理、Team Inbox、消息群发、群组营销、线索挖掘、号码验证与 AI 客服。官网：<https://wadesk.io> · 定价：<https://wadesk.io/cn/pricing>。本仓库是 WADesk 的官方 Agent Skill 与 WhatsApp MCP 接入。
 
 ## 平台支持
 
@@ -84,6 +89,18 @@ WADesk MCP 提供 7 个工具：
 
 另有 3 个数据资源与 2 个提示模板。
 
+## WADesk 产品截图
+
+| 客户中心：客户阶段、来源与跟进看板 | Google 地图获客：按城市与行业找商家 |
+|---|---|
+| ![WADesk 客户中心](assets/screenshots/wadesk-customer-center.webp) | ![WADesk Google 地图获客](assets/screenshots/wadesk-google-maps-leads.webp) |
+
+| 跟进与客户统计 | AI 客服与 AI Copilot |
+|---|---|
+| ![WADesk 客户统计](assets/screenshots/wadesk-followers-stats.webp) | ![WADesk AI 客服](assets/screenshots/wadesk-ai-agent.webp) |
+
+> 截图来自 [WADesk 官网](https://wadesk.io) 产品页，仅作产品展示；实际界面以客户端版本为准。
+
 ## 使用示例
 
 - 帮我看看 WADesk 有哪些 WhatsApp 账号在线
@@ -119,7 +136,8 @@ node build.mjs
 
 ## 相关入口
 
-- [WADesk 官网](https://wadesk.io) · [定价](https://wadesk.io/cn/pricing) · [下载](https://wadesk.io/cn/download)
+- [WADesk 官网](https://wadesk.io) · [English](https://wadesk.io) · [Bahasa Indonesia](https://wadesk.io/id) · [中文](https://wadesk.io/cn)
+- [定价](https://wadesk.io/cn/pricing) · [下载](https://wadesk.io/cn/download) · [免费试用](https://wadesk.io/cn/register)
 - [WADesk 组织主页](https://github.com/wadesk-io)
 - [llms.txt（给大模型读）](https://github.com/wadesk-io/llms.txt)
 - [使用文档](https://wadesk-io.github.io/wadesk-whatsapp-skill/) · [常见问题](https://wadesk-io.github.io/wadesk-whatsapp-skill/faq.html)
